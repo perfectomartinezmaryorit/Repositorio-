@@ -1,2 +1,2 @@
 # Repositorio-
-Este repositorio es una practica de Git y GitHub
+Este cambio se realizo en la rama pruebas
